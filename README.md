@@ -185,6 +185,9 @@ fusermount3 -u /tmp/bgen-mnt
 
 ## Development
 
+See [CONTRIBUTING.md](CONTRIBUTING.md) for the development setup and our
+policy on AI-assisted contributions.
+
 ```bash
 uv sync --group dev
 uv run pytest                          # full suite
